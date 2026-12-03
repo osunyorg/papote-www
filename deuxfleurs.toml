@@ -23,6 +23,10 @@ from = "/actualites/2026-10-13-je-lilia-hassaine/index.html"
 to = "/actualites/2026-09-21-je-lilia-hassaine/"
 
 [[redirects]]
+from = "/agenda/2026/atelier-massage-bebe/index.html"
+to = "/agenda/2027/atelier-massage-bebe/"
+
+[[redirects]]
 from = "/actualites/2026-07-13-laure-rolin-chez-papote/index.html"
 to = "/actualites/2026-07-13-lecture-enfants-album-jeunesse-livres-petits/"
 
