@@ -19,6 +19,10 @@ from = "/agenda/2026/yoga/index.html"
 to = "/agenda/2026/yoga-1/"
 
 [[redirects]]
+from = "/agenda/2026/atelier-langue-des-signes/index.html"
+to = "/agenda/2027/atelier-langue-des-signes/"
+
+[[redirects]]
 from = "/actualites/2026-10-13-je-lilia-hassaine/index.html"
 to = "/actualites/2026-09-21-je-lilia-hassaine/"
 
