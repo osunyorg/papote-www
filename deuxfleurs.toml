@@ -15,6 +15,10 @@ for = ["**/*.png", "**/*.jpg", "**/*.jpeg", "**/*.gif", "**/*.webp"]
 Cache-Control = "max-age=31536000, no-transform, public"
 
 [[redirects]]
+from = "/agenda/2026/atelier-lire-et-chanter/index.html"
+to = "/agenda/2027/atelier-lire-et-chanter/"
+
+[[redirects]]
 from = "/agenda/2026/yoga/index.html"
 to = "/agenda/2026/yoga-1/"
 
