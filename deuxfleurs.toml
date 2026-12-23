@@ -19,10 +19,6 @@ from = "/agenda/2026/atelier-lire-et-chanter/index.html"
 to = "/agenda/2027/atelier-lire-et-chanter/"
 
 [[redirects]]
-from = "/agenda/2026/yoga/index.html"
-to = "/agenda/2026/yoga-1/"
-
-[[redirects]]
 from = "/agenda/2026/atelier-langue-des-signes/index.html"
 to = "/agenda/2027/atelier-langue-des-signes/"
 
